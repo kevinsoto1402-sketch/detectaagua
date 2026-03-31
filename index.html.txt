@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FugasPro - Detección de Fugas</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-blue-50 text-gray-900">
+
+<!-- NAVBAR -->
+<header class="bg-white shadow-sm p-4 flex justify-between items-center">
+  <h1 class="text-blue-700 font-bold text-xl">FugasPro</h1>
+  <a href="https://wa.me/56945905095" target="_blank" class="bg-green-500 text-white px-4 py-2 rounded-full">
+    WhatsApp
+  </a>
+</header>
+
+<!-- HERO -->
+<section class="text-center py-16 px-6">
+  <h2 class="text-4xl font-bold mb-4">
+    Detectamos fugas <span class="text-green-500">sin romper</span>
+  </h2>
+  <p class="text-gray-600 mb-6">
+    Atención inmediata en Santiago. Servicio profesional garantizado.
+  </p>
+
+  <a href="https://wa.me/56945905095" target="_blank" class="bg-green-500 text-white px-6 py-3 rounded-full text-lg">
+    Cotizar ahora
+  </a>
+</section>
+
+<!-- SERVICIOS -->
+<section class="grid md:grid-cols-3 gap-6 px-6 py-10">
+  <div class="bg-white p-6 rounded-xl shadow">
+    <h3 class="text-blue-700 font-semibold">Detección profesional</h3>
+    <p class="text-gray-500">Tecnología avanzada sin romper.</p>
+  </div>
+
+  <div class="bg-white p-6 rounded-xl shadow">
+    <h3 class="text-blue-700 font-semibold">Reparación</h3>
+    <p class="text-gray-500">Soluciones rápidas y efectivas.</p>
+  </div>
+
+  <div class="bg-white p-6 rounded-xl shadow">
+    <h3 class="text-blue-700 font-semibold">Inspección</h3>
+    <p class="text-gray-500">Diagnóstico completo.</p>
+  </div>
+</section>
+
+<!-- PRECIOS -->
+<section class="text-center py-12">
+  <h2 class="text-2xl font-bold mb-6">Planes</h2>
+
+  <div class="grid md:grid-cols-3 gap-6 px-6">
+    <div class="bg-white p-6 rounded-xl shadow">
+      <h3>Diagnóstico</h3>
+      <p class="text-green-500 text-xl">$19.990</p>
+    </div>
+
+    <div class="bg-white p-6 rounded-xl shadow">
+      <h3>Detección</h3>
+      <p class="text-green-500 text-xl">$49.990</p>
+    </div>
+
+    <div class="bg-white p-6 rounded-xl shadow">
+      <h3>Completo</h3>
+      <p class="text-green-500 text-xl">Desde $89.990</p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="bg-blue-700 text-white text-center py-12">
+  <h2 class="text-2xl font-bold mb-4">¿Tienes una fuga?</h2>
+  <a href="https://wa.me/56945905095" target="_blank" class="bg-green-500 px-6 py-3 rounded-full">
+    Escríbeme ahora
+  </a>
+</section>
+
+</body>
+</html>
